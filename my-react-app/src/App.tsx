@@ -3,10 +3,10 @@ import { useState, useEffect } from "react";
 type Todo = {
   id: number;
   title: string;
-  memo?: string;
+  memo: string;
   color: string;
   priority: number;
-  deadline?: string;
+  deadline: string;
   done: boolean;
 };
 

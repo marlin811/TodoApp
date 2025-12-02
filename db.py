@@ -15,7 +15,6 @@ class Todo(Base):
     title = Column('title',String, index=True)
     memo = Column('memo',String, nullable=True)
     deadline = Column('deadline',Date, nullable=True)
-    color = Column('color',String, default="blue")
     priority = Column('priority',Integer, default=3)
     done = Column('done',Boolean, default=False)
 
